@@ -1,10 +1,12 @@
 name: scan
 
 # All-market favorite scanner (polyedge/scanner.py): buys 85%+ favorites in any
-# live market ending within 24h, up to 30% of the account per trade. Paper unless
-# the repo variable POLYEDGE_SCAN_MODE is "live". No schedule yet: the project is
-# paused, so this only runs when dispatched by hand. A KILL file blocks all buys.
+# live market ending within 24h, up to 30% of the account per trade. Mode follows
+# POLYEDGE_SCAN_MODE, else POLYEDGE_MODE. Each job loops ~5h45m; the hourly schedule
+# queues the next. A KILL file in the repo root blocks all buys.
 on:
+  schedule:
+    - cron: "30 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -21,7 +23,7 @@ jobs:
     env:
       POLYMARKET_KEY_ID: ${{ secrets.POLYMARKET_KEY_ID }}
       POLYMARKET_SECRET_KEY: ${{ secrets.POLYMARKET_SECRET_KEY }}
-      POLYEDGE_MODE: ${{ vars.POLYEDGE_SCAN_MODE || 'paper' }}
+      POLYEDGE_MODE: ${{ vars.POLYEDGE_SCAN_MODE || vars.POLYEDGE_MODE || 'paper' }}
       POLYEDGE_KILL: ${{ vars.POLYEDGE_KILL }}
       POLYEDGE_SCAN_MAX_TOTAL_USD: ${{ vars.POLYEDGE_SCAN_MAX_TOTAL_USD }}
       POLYEDGE_SCAN_MIN_PRICE: ${{ vars.POLYEDGE_SCAN_MIN_PRICE }}
