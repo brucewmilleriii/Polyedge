@@ -3,3 +3,4 @@
 {"slug": "asc-nfl-ne-kc-2026-12-21-2h-neg-3pt5", "settlement": 1.0, "won_side": "yes", "our_side": "no", "won": false, "price": 0.96, "filled": 29.0}
 {"slug": "tsc-nfl-ne-kc-2026-12-21-4q-10pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.98, "filled": 14.87}
 {"slug": "aec-cbb-belm-illst-2026-12-21", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.91, "filled": 40.94}
+{"slug": "aec-nba-ind-lal-2026-12-21", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.93, "filled": 31.0}
