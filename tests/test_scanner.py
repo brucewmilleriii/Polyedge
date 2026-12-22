@@ -118,3 +118,14 @@ def test_game_start_sets_horizon_for_sports():
     sc.s, sc.md, sc.journal, sc.clock = s, MD(), J(), lambda: now.timestamp()
     sc.stats, sc._sampled = {}, False
     assert [m["slug"] for m in sc.candidates()] == ["live-game"]
+
+
+def test_30_percent_holds_when_live_balance_lags(env):
+    """The live account balance stays put for a while after a fill; that must not raise the ceiling."""
+    ms = [_market(env, f"fav{i}", 0.90, 0.12) for i in range(3)]
+    sc = _scanner(env, ms)
+    start = env.broker.total_cash()
+    env.broker.total_cash = lambda: start  # lagging balance, as the live API reports it
+    sc.scan_once()
+    for t in sc.trades:
+        assert t["contracts"] * 0.90 <= 0.30 * start + 1

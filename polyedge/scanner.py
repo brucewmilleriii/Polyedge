@@ -235,7 +235,9 @@ class Scanner:
     def place(self, slug: str, market: dict[str, Any], side: str, ask: float, depth: float) -> bool:
         s = self.s
         positions = self.broker.positions()
-        equity = self.broker.total_cash() + mark_value(positions, self.md)
+        # Buying power, not the account balance: the live balance lags a fill by a while, so
+        # balance + positions counted fresh buys twice and let one trade take 38% (2026-12-22).
+        equity = self.broker.cash() + self.broker.pending_buy_notional() + mark_value(positions, self.md)
         budget = min(s.scan_trade_frac * equity, self.broker.cash())
         if s.scan_max_total_usd > 0:  # 0 = no cap on total money at risk (Bruce, 2026-12-22)
             budget = min(budget, s.scan_max_total_usd - self.exposure())
