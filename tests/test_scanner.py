@@ -88,3 +88,33 @@ def test_pick_skips_wide_books():
     assert pick_favorite(book, 0.85, 0.98, 0.25)[0] == "yes"
     wide = {"bids": [{"px": px(0.50), "qty": "10"}], "offers": [{"px": px(0.90), "qty": "10"}]}
     assert pick_favorite(wide, 0.85, 0.98, 0.25) is None
+
+
+def test_game_start_sets_horizon_for_sports():
+    """A game today counts even when its listed end date is weeks away."""
+    import datetime as dt
+    from polyedge.scanner import Scanner
+
+    now = dt.datetime(2026, 12, 22, 3, 0, tzinfo=dt.timezone.utc)
+    far = (now + dt.timedelta(days=20)).isoformat()
+
+    class MD:
+        def list_markets(self, limit, offset):
+            if offset:
+                return []
+            return [
+                {"slug": "live-game", "end_date": far, "game_start_time": (now - dt.timedelta(hours=1)).isoformat(), "yes_price": 0.9},
+                {"slug": "old-game", "end_date": far, "game_start_time": (now - dt.timedelta(hours=9)).isoformat(), "yes_price": 0.9},
+                {"slug": "future-cup", "end_date": far, "game_start_time": None, "yes_price": 0.9},
+            ]
+
+    class J:
+        def log(self, *a, **k):
+            pass
+
+    from polyedge.config import Settings
+    s = Settings()
+    sc = Scanner.__new__(Scanner)
+    sc.s, sc.md, sc.journal, sc.clock = s, MD(), J(), lambda: now.timestamp()
+    sc.stats, sc._sampled = {}, False
+    assert [m["slug"] for m in sc.candidates()] == ["live-game"]
