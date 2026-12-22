@@ -2,6 +2,7 @@
 
     python -m polyedge run      # one trading run (paper unless POLYEDGE_MODE=live)
     python -m polyedge crypto   # BTC Up/Down closing-minutes loop (no Claude calls)
+    python -m polyedge scan     # all-market 85%+ favorite scanner (no Claude calls)
     python -m polyedge crypto-report  # stats for the crypto loop, from state/crypto/
     python -m polyedge status   # print portfolio, P&L and recent decisions
     python -m polyedge dashboard [--out FILE]  # write the dashboard page from state/
@@ -81,6 +82,21 @@ def cmd_crypto(settings: Settings) -> None:
     print(f"{len(trades)} trades this run.")
 
 
+def cmd_scan(settings: Settings) -> None:
+    from dataclasses import replace
+
+    from polyedge.scanner import Scanner
+
+    settings = replace(settings, state_dir=settings.state_dir / "scan")
+    run_id = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    md, broker, risk = build(settings)
+    journal = Journal(settings.state_dir, run_id, settings.mode)
+    journal.log("scan_start", minutes=settings.scan_run_minutes)
+    trades = Scanner(settings, md, broker, risk, journal).run(settings.scan_run_minutes)
+    journal.log("scan_end", trades=len(trades))
+    print(f"{len(trades)} trades this run.")
+
+
 def _write_performance(settings: Settings, broker) -> None:
     """Per-category and per-strategy paper P&L and Brier score, for review outside the agent."""
     from polyedge.agent import track_record
@@ -132,7 +148,7 @@ def cmd_status(settings: Settings) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="polyedge")
-    parser.add_argument("command", choices=["run", "crypto", "crypto-report", "status", "dashboard"])
+    parser.add_argument("command", choices=["run", "crypto", "scan", "crypto-report", "status", "dashboard"])
     parser.add_argument("--out", default="dashboard.html", help="dashboard output file")
     args = parser.parse_args()
     settings = Settings.from_env()
@@ -148,7 +164,7 @@ def main() -> None:
 
         print(render(settings, Path(args.out)))
         return
-    {"run": cmd_run, "crypto": cmd_crypto, "status": cmd_status}[args.command](settings)
+    {"run": cmd_run, "crypto": cmd_crypto, "scan": cmd_scan, "status": cmd_status}[args.command](settings)
 
 
 if __name__ == "__main__":

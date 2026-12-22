@@ -94,6 +94,20 @@ class Settings:
     crypto_rest_secs: float = 30.0
     crypto_cancel_secs_left: float = 10.0
     crypto_run_minutes: float = 345.0
+    # "scan" (polyedge/scanner.py): buy 85%+ favorites across all live markets.
+    scan_min_price: float = 0.85
+    scan_max_price: float = 0.98
+    scan_trade_frac: float = 0.30  # never more than this share of the account on one trade
+    scan_max_hours: float = 24.0  # only markets ending this soon, so money turns over
+    scan_min_secs_left: float = 30.0
+    scan_max_other_ask: float = 0.25
+    scan_max_markets: int = 3000
+    scan_interval_secs: float = 60.0
+    scan_cancel_after_secs: float = 3.0
+    scan_run_minutes: float = 345.0
+    scan_max_total_usd: float = 0.0  # 0 = no cap on total money at risk
+    scan_max_daily_loss_usd: float = 0.0  # 0 = off
+    scan_max_weekly_loss_usd: float = 0.0  # 0 = off
     # Minimum gap between Claude's probability and the price paid, after fees.
     min_edge: float = 0.05
     # Empty means every category is allowed.
@@ -156,6 +170,15 @@ class Settings:
             crypto_min_secs_left=_float("POLYEDGE_CRYPTO_MIN_SECS_LEFT", cls.crypto_min_secs_left),
             crypto_poll_secs=_float("POLYEDGE_CRYPTO_POLL_SECS", cls.crypto_poll_secs),
             crypto_run_minutes=_float("POLYEDGE_CRYPTO_RUN_MINUTES", cls.crypto_run_minutes),
+            scan_min_price=_float("POLYEDGE_SCAN_MIN_PRICE", cls.scan_min_price),
+            scan_max_price=_float("POLYEDGE_SCAN_MAX_PRICE", cls.scan_max_price),
+            scan_trade_frac=_float("POLYEDGE_SCAN_TRADE_FRAC", cls.scan_trade_frac),
+            scan_max_hours=_float("POLYEDGE_SCAN_MAX_HOURS", cls.scan_max_hours),
+            scan_interval_secs=_float("POLYEDGE_SCAN_INTERVAL_SECS", cls.scan_interval_secs),
+            scan_run_minutes=_float("POLYEDGE_SCAN_RUN_MINUTES", cls.scan_run_minutes),
+            scan_max_total_usd=_float("POLYEDGE_SCAN_MAX_TOTAL_USD", cls.scan_max_total_usd),
+            scan_max_daily_loss_usd=_float("POLYEDGE_SCAN_MAX_DAILY_LOSS_USD", cls.scan_max_daily_loss_usd),
+            scan_max_weekly_loss_usd=_float("POLYEDGE_SCAN_MAX_WEEKLY_LOSS_USD", cls.scan_max_weekly_loss_usd),
             paper_starting_cash=_float("POLYEDGE_PAPER_STARTING_CASH", cls.paper_starting_cash),
             state_dir=Path(os.environ.get("POLYEDGE_STATE_DIR", "state")),
         )
