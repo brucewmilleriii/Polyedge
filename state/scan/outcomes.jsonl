@@ -1,1 +1,4 @@
 {"slug": "aec-nba-pho-min-2026-12-21", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.98, "filled": 30.0}
+{"slug": "atc-nfl-ne-kc-2026-12-21-winner-2h-ne", "settlement": 1.0, "won_side": "yes", "our_side": "no", "won": false, "price": 0.88, "filled": 4.0}
+{"slug": "asc-nfl-ne-kc-2026-12-21-2h-neg-3pt5", "settlement": 1.0, "won_side": "yes", "our_side": "no", "won": false, "price": 0.96, "filled": 29.0}
+{"slug": "tsc-nfl-ne-kc-2026-12-21-4q-10pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.98, "filled": 14.87}
