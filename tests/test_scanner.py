@@ -129,3 +129,12 @@ def test_30_percent_holds_when_live_balance_lags(env):
     sc.scan_once()
     for t in sc.trades:
         assert t["contracts"] * 0.90 <= 0.30 * start + 1
+
+
+def test_no_book_reads_without_cash(env):
+    sc = _scanner(env, [_market(env, "fav", 0.90, 0.12)])
+    env.broker.cash = lambda: 0.19
+    calls = []
+    env.md.book = lambda slug: calls.append(slug) or {}
+    assert sc.scan_once() == 0
+    assert calls == []

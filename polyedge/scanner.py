@@ -205,6 +205,12 @@ class Scanner:
         mine = self.own_slugs()
         cands = self.candidates()
         self.stats.update(candidates=len(cands), books=0, in_band=0)
+        if self.broker.cash() < self.s.scan_min_price:
+            # Not enough for one contract: skip the book reads, which hit the rate limit and
+            # stretched one scan to an hour while cash was tied up (2026-12-22).
+            self.stats["no_cash"] = True
+            return 0
+        self.stats["no_cash"] = False
         for m in cands:
             slug = m["slug"]
             if not slug or slug in held or slug in mine:
@@ -223,6 +229,8 @@ class Scanner:
             if pick is None:
                 continue
             self.stats["in_band"] += 1
+            if self.broker.cash() < pick[1]:
+                break
             if self.place(slug, m, *pick):
                 placed += 1
                 mine.add(slug)
