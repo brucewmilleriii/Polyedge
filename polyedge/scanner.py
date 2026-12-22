@@ -291,7 +291,8 @@ class Scanner:
                     self.journal.log("sync", event=e)
                 self.record_outcomes()
                 n = self.scan_once()
-                self.journal.log("scan", placed=n, cash=round(self.broker.cash(), 2), **self.stats)
+                self.journal.log("scan", placed=n, cash=round(self.broker.cash(), 2),
+                                 balance=round(self.broker.total_cash(), 2), **self.stats)
             except Exception as e:  # keep going through API hiccups
                 msg = str(e)
                 self.journal.log("scan_error", error="rate limited" if "429" in msg or "1015" in msg else msg[:300])
