@@ -169,11 +169,16 @@ class Scanner:
                 break
             if not self._sampled:  # one look at what the API returns, to check the filters against
                 self._sampled = True
-                self.journal.log("scan_sample", markets=[{k: m.get(k) for k in ("slug", "category", "end_date", "yes_price")}
+                self.journal.log("scan_sample", markets=[{k: m.get(k) for k in ("slug", "category", "end_date", "game_start_time", "yes_price")}
                                                           for m in page[:8]])
             st["listed"] += len(page)
             for m in page:
                 end = _ts(m.get("end_date"))
+                start = _ts(m.get("game_start_time"))
+                if start is not None and start.timestamp() > now - self.s.scan_game_hours * 3600:
+                    # Sports markets list an end date weeks after the game; the game decides them.
+                    game_end = start + dt.timedelta(hours=self.s.scan_game_hours)
+                    end = game_end if end is None else min(end, game_end)
                 if end is None:
                     st["no_end"] += 1
                     continue

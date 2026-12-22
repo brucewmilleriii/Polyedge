@@ -164,6 +164,7 @@ def summarize_market(m: dict[str, Any]) -> dict[str, Any]:
         "question": m.get("question") or m.get("title"),
         "category": m.get("category"),
         "end_date": m.get("endDate"),
+        "game_start_time": m.get("gameStartTime"),
         "yes_price": yes_price,
         "market_type": m.get("marketType"),
     }

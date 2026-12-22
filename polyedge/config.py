@@ -101,7 +101,8 @@ class Settings:
     scan_max_hours: float = 24.0  # only markets ending this soon, so money turns over
     scan_min_secs_left: float = 30.0
     scan_max_other_ask: float = 0.25
-    scan_max_markets: int = 3000
+    scan_max_markets: int = 20000
+    scan_game_hours: float = 4.0  # a game is decided within this long of its start, whatever its end date says
     scan_interval_secs: float = 60.0
     scan_cancel_after_secs: float = 3.0
     scan_run_minutes: float = 345.0
@@ -174,6 +175,7 @@ class Settings:
             scan_max_price=_float("POLYEDGE_SCAN_MAX_PRICE", cls.scan_max_price),
             scan_trade_frac=_float("POLYEDGE_SCAN_TRADE_FRAC", cls.scan_trade_frac),
             scan_max_hours=_float("POLYEDGE_SCAN_MAX_HOURS", cls.scan_max_hours),
+            scan_game_hours=_float("POLYEDGE_SCAN_GAME_HOURS", cls.scan_game_hours),
             scan_interval_secs=_float("POLYEDGE_SCAN_INTERVAL_SECS", cls.scan_interval_secs),
             scan_run_minutes=_float("POLYEDGE_SCAN_RUN_MINUTES", cls.scan_run_minutes),
             scan_max_total_usd=_float("POLYEDGE_SCAN_MAX_TOTAL_USD", cls.scan_max_total_usd),
