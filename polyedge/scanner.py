@@ -74,6 +74,8 @@ class Scanner:
         self.outcomes_path = settings.state_dir / "outcomes.jsonl"
         self.trades: list[dict[str, Any]] = []
         self._ends: dict[str, float] = {}  # own slug -> end time, until its outcome is logged
+        self.stats: dict[str, Any] = {}  # counts from the last scan, journaled with each "scan" row
+        self._sampled = False
 
     # -- own results ---------------------------------------------------------------
 
@@ -159,14 +161,29 @@ class Scanner:
         """Live markets ending within scan_max_hours whose listed price is near the band."""
         now = self.clock()
         out, offset = [], 0
+        st = self.stats
+        st.update(listed=0, no_end=0, ended=0, too_far=0, in_window=0)
         while offset < self.s.scan_max_markets:
             page = self.md.list_markets(limit=100, offset=offset)
             if not page:
                 break
+            if not self._sampled:  # one look at what the API returns, to check the filters against
+                self._sampled = True
+                self.journal.log("scan_sample", markets=[{k: m.get(k) for k in ("slug", "category", "end_date", "yes_price")}
+                                                          for m in page[:8]])
+            st["listed"] += len(page)
             for m in page:
                 end = _ts(m.get("end_date"))
-                if end is None or not now + self.s.scan_min_secs_left < end.timestamp() <= now + self.s.scan_max_hours * 3600:
+                if end is None:
+                    st["no_end"] += 1
                     continue
+                if end.timestamp() <= now + self.s.scan_min_secs_left:
+                    st["ended"] += 1
+                    continue
+                if end.timestamp() > now + self.s.scan_max_hours * 3600:
+                    st["too_far"] += 1
+                    continue
+                st["in_window"] += 1
                 yp = m.get("yes_price")
                 if yp is not None and self.s.scan_min_price - 0.05 <= max(yp, 1 - yp):
                     out.append({**m, "end_ts": end.timestamp()})
@@ -181,7 +198,9 @@ class Scanner:
         placed = 0
         held = {p.slug for p in self.broker.positions()}
         mine = self.own_slugs()
-        for m in self.candidates():
+        cands = self.candidates()
+        self.stats.update(candidates=len(cands), books=0, in_band=0)
+        for m in cands:
             slug = m["slug"]
             if not slug or slug in held or slug in mine:
                 continue
@@ -194,9 +213,11 @@ class Scanner:
             except Exception as e:
                 self.journal.log("scan_error", slug=slug, error=str(e)[:300])
                 continue
+            self.stats["books"] += 1
             pick = pick_favorite(raw, self.s.scan_min_price, self.s.scan_max_price, self.s.scan_max_other_ask)
             if pick is None:
                 continue
+            self.stats["in_band"] += 1
             if self.place(slug, m, *pick):
                 placed += 1
                 mine.add(slug)
@@ -255,7 +276,7 @@ class Scanner:
                     self.journal.log("sync", event=e)
                 self.record_outcomes()
                 n = self.scan_once()
-                self.journal.log("scan", placed=n, cash=round(self.broker.cash(), 2))
+                self.journal.log("scan", placed=n, cash=round(self.broker.cash(), 2), **self.stats)
             except Exception as e:  # keep going through API hiccups
                 msg = str(e)
                 self.journal.log("scan_error", error="rate limited" if "429" in msg or "1015" in msg else msg[:300])
