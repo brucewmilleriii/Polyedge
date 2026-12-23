@@ -15,3 +15,6 @@
 {"slug": "asc-cfb-toledo-gas-2026-12-22-neg-13pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.945, "filled": 1.0}
 {"slug": "aec-wcbb-tamu-pacfc-2026-12-22", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.94, "filled": 1.0}
 {"slug": "aec-wcbb-loymry-nevada-2026-12-22", "settlement": 0.0, "won_side": "no", "our_side": "yes", "won": false, "price": 0.98, "filled": 21.0}
+{"slug": "aec-cbb-norfst-drexel-2026-12-22", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.87, "filled": 26.0}
+{"slug": "aec-cbb-buf-ri-2026-12-22", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.85, "filled": 22.36}
+{"slug": "aec-wcbb-butl-creigh-2026-12-22", "settlement": 1.0, "won_side": "yes", "our_side": "no", "won": false, "price": 0.87, "filled": 1.0}
