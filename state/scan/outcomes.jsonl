@@ -43,3 +43,6 @@
 {"slug": "aec-cbb-alast-hawaii-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.98, "filled": 1.0}
 {"slug": "aec-wcbb-prov-george-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.85, "filled": 1.0}
 {"slug": "aec-wcbb-norfst-hpnt-2026-12-23", "settlement": 1.0, "won_side": "yes", "our_side": "no", "won": false, "price": 0.89, "filled": 10.46}
+{"slug": "aec-wcbb-colst-loych-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "yes", "won": false, "price": 0.85, "filled": 0.98}
+{"slug": "aec-wcbb-incar-smu-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.91, "filled": 3.0}
+{"slug": "aec-cbb-njit-wag-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.92, "filled": 1.0}
