@@ -57,3 +57,5 @@
 {"slug": "asc-cfb-utsa-airf-2026-12-23-neg-17pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 20.0}
 {"slug": "asc-cfb-utsa-airf-2026-12-23-neg-16pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 11.31}
 {"slug": "aec-cfb-utsa-airf-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.875, "filled": 5.97}
+{"slug": "aec-cbb-selou-day-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.93, "filled": 21.0}
+{"slug": "aec-nba-cle-was-2026-12-23", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.93, "filled": 21.18}
