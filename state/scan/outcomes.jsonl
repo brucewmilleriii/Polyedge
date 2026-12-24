@@ -59,3 +59,11 @@
 {"slug": "aec-cfb-utsa-airf-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.875, "filled": 5.97}
 {"slug": "aec-cbb-selou-day-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.93, "filled": 21.0}
 {"slug": "aec-nba-cle-was-2026-12-23", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.93, "filled": 21.18}
+{"slug": "aec-nba-sa-bkn-2026-12-23", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.92, "filled": 22.0}
+{"slug": "asc-cfb-stan-oregst-2026-12-23-neg-27pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.965, "filled": 0.99}
+{"slug": "aec-cfb-stan-oregst-2026-12-23", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.93, "filled": 25.0}
+{"slug": "asc-cfb-stan-oregst-2026-12-23-neg-23pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.885, "filled": 13.0}
+{"slug": "asc-cfb-stan-oregst-2026-12-23-neg-3pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.925, "filled": 1.1}
+{"slug": "asc-cfb-stan-oregst-2026-12-23-neg-13pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.89, "filled": 2.0}
+{"slug": "asc-cfb-stan-oregst-2026-12-23-neg-10pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.905, "filled": 14.55}
+{"slug": "asc-cfb-stan-oregst-2026-12-23-neg-2pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.95, "filled": 9.55}
