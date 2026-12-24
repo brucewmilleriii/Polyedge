@@ -54,3 +54,6 @@
 {"slug": "aec-cbb-ohio-robms-2026-12-23", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.94, "filled": 4.0}
 {"slug": "aec-cbb-george-uconn-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.92, "filled": 1.0}
 {"slug": "aec-cbb-boise-nmx-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.91, "filled": 4.79}
+{"slug": "asc-cfb-utsa-airf-2026-12-23-neg-17pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 20.0}
+{"slug": "asc-cfb-utsa-airf-2026-12-23-neg-16pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 11.31}
+{"slug": "aec-cfb-utsa-airf-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.875, "filled": 5.97}
