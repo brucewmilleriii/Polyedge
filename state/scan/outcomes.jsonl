@@ -90,3 +90,14 @@
 {"slug": "astatc-nfl-hou-phi-2026-12-24-race35-hou", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.92, "filled": 1.0}
 {"slug": "atc-nfl-hou-phi-2026-12-24-winner-1h-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.93, "filled": 2.0}
 {"slug": "astatc-nfl-hou-phi-2026-12-24-margin-long-15-plus", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.86, "filled": 2.0}
+{"slug": "atc-nfl-gb-chi-2026-12-25-winner-1h-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.92, "filled": 27.0}
+{"slug": "atc-nfl-gb-chi-2026-12-25-winner-2h-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.95, "filled": 26.0}
+{"slug": "atc-nfl-gb-chi-2026-12-25-winner-2q-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.9, "filled": 11.92}
+{"slug": "atc-nfl-gb-chi-2026-12-25-winner-4q-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.91, "filled": 10.96}
+{"slug": "atc-nfl-gb-chi-2026-12-25-winner-3q-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.85, "filled": 28.21}
+{"slug": "astatc-nfl-gb-chi-2026-12-25-margin-long-15-plus", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.95, "filled": 1.0}
+{"slug": "astatc-nfl-gb-chi-2026-12-25-margin-long-7-14", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.85, "filled": 33.0}
+{"slug": "astatc-nfl-gb-chi-2026-12-25-margin-short-15-plus", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.96, "filled": 10.76}
+{"slug": "astatc-nfl-gb-chi-2026-12-25-toyd-chi-350pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.94, "filled": 10.62}
+{"slug": "atc-nfl-gb-chi-2026-12-25-winner-2h-chi", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.92, "filled": 29.33}
+{"slug": "astatc-nfl-gb-chi-2026-12-25-margin-long-1-6", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.89, "filled": 2.0}
