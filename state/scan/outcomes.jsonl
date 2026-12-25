@@ -83,3 +83,10 @@
 {"slug": "astatc-cfb-librty-nmx-2026-12-23-margin-s25", "settlement": 0.0, "won_side": "no", "our_side": "yes", "won": false, "price": 0.94, "filled": 4.0}
 {"slug": "aec-nba-dal-sac-2026-12-23", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.88, "filled": 1.0}
 {"slug": "aec-nba-gs-lac-2026-12-23", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.93, "filled": 23.0}
+{"slug": "atc-nfl-hou-phi-2026-12-24-winner-2h-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.93, "filled": 23.0}
+{"slug": "atc-nfl-hou-phi-2026-12-24-winner-4q-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.87, "filled": 24.0}
+{"slug": "astatc-nfl-hou-phi-2026-12-24-margin-short-1-6", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.89, "filled": 10.74}
+{"slug": "astatc-nfl-hou-phi-2026-12-24-tfg-hou-0pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.87, "filled": 25.0}
+{"slug": "astatc-nfl-hou-phi-2026-12-24-race35-hou", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.92, "filled": 1.0}
+{"slug": "atc-nfl-hou-phi-2026-12-24-winner-1h-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.93, "filled": 2.0}
+{"slug": "astatc-nfl-hou-phi-2026-12-24-margin-long-15-plus", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.86, "filled": 2.0}
