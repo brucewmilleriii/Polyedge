@@ -123,3 +123,9 @@
 {"slug": "asc-cfb-marsh-cmich-2026-12-26-neg-14pt5", "settlement": 1.0, "won_side": "yes", "our_side": "no", "won": false, "price": 0.85, "filled": 14.51}
 {"slug": "asc-cfb-marsh-cmich-2026-12-26-neg-28pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.98, "filled": 10.0}
 {"slug": "asc-cfb-marsh-cmich-2026-12-26-neg-27pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.98, "filled": 1.0}
+{"slug": "asc-cfb-marsh-cmich-2026-12-26-neg-23pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.98, "filled": 20.0}
+{"slug": "asc-cfb-marsh-cmich-2026-12-26-neg-21pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.975, "filled": 11.0}
+{"slug": "asc-cfb-marsh-cmich-2026-12-26-neg-16pt5", "settlement": 1.0, "won_side": "yes", "our_side": "no", "won": false, "price": 0.915, "filled": 0.1}
+{"slug": "asc-cfb-marsh-cmich-2026-12-26-pos-7pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.855, "filled": 2.0}
+{"slug": "asc-cfb-marsh-cmich-2026-12-26-pos-14pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.93, "filled": 0.01}
+{"slug": "asc-cfb-marsh-cmich-2026-12-26-pos-16pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.945, "filled": 0.96}
