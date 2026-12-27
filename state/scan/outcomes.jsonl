@@ -113,3 +113,8 @@
 {"slug": "asc-cfb-jmad-pitt-2026-12-26-pos-2pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.895, "filled": 45.0}
 {"slug": "asc-cfb-jmad-pitt-2026-12-26-pos-3pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.935, "filled": 9.0}
 {"slug": "asc-cfb-jmad-pitt-2026-12-26-neg-7pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.855, "filled": 0.97}
+{"slug": "asc-cfb-ill-ncar-2026-12-26-neg-6pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.91, "filled": 49.0}
+{"slug": "asc-cfb-ill-ncar-2026-12-26-neg-5pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.915, "filled": 1.0}
+{"slug": "asc-cfb-ill-ncar-2026-12-26-neg-4pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.93, "filled": 48.0}
+{"slug": "asc-cfb-ill-ncar-2026-12-26-neg-2pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.955, "filled": 29.1}
+{"slug": "asc-cfb-ill-ncar-2026-12-26-neg-1pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.965, "filled": 2.1}
