@@ -129,3 +129,11 @@
 {"slug": "asc-cfb-marsh-cmich-2026-12-26-pos-7pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.855, "filled": 2.0}
 {"slug": "asc-cfb-marsh-cmich-2026-12-26-pos-14pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.93, "filled": 0.01}
 {"slug": "asc-cfb-marsh-cmich-2026-12-26-pos-16pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.945, "filled": 0.96}
+{"slug": "asc-cfb-minnst-ucf-2026-12-26-neg-23pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 49.0}
+{"slug": "asc-cfb-minnst-ucf-2026-12-26-neg-21pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.96, "filled": 1.0}
+{"slug": "asc-cfb-minnst-ucf-2026-12-26-neg-20pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 36.18}
+{"slug": "asc-cfb-minnst-ucf-2026-12-26-neg-17pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.94, "filled": 2.0}
+{"slug": "asc-cfb-minnst-ucf-2026-12-26-neg-9pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 18.0}
+{"slug": "asc-cfb-minnst-ucf-2026-12-26-neg-7pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.965, "filled": 25.0}
+{"slug": "asc-cfb-minnst-ucf-2026-12-26-neg-5pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.915, "filled": 12.36}
+{"slug": "asc-cfb-minnst-ucf-2026-12-26-neg-8pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 11.0}
