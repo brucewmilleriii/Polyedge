@@ -152,3 +152,16 @@
 {"slug": "astatc-nfl-cle-bal-2026-12-27-race21-none", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.92, "filled": 55.0}
 {"slug": "astatc-nfl-cle-bal-2026-12-27-htft-home-tie", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.9, "filled": 61.0}
 {"slug": "astatc-nfl-lac-mia-2026-12-27-toyd-lac-450pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.95, "filled": 1.0}
+{"slug": "atc-nfl-ten-lv-2026-12-27-winner-1h-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.92, "filled": 10.0}
+{"slug": "atc-nfl-ten-lv-2026-12-27-winner-2h-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.94, "filled": 2.0}
+{"slug": "atc-nfl-ten-lv-2026-12-27-winner-1h-lv", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.97, "filled": 62.0}
+{"slug": "atc-nfl-ten-lv-2026-12-27-winner-2q-ten", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.96, "filled": 62.0}
+{"slug": "atc-nfl-ten-lv-2026-12-27-winner-2q-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.87, "filled": 68.0}
+{"slug": "atc-nfl-ten-lv-2026-12-27-winner-4q-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.89, "filled": 8.82}
+{"slug": "astatc-nfl-ten-lv-2026-12-27-toyd-lv-450pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.87, "filled": 1.0}
+{"slug": "astatc-nfl-ten-lv-2026-12-27-tfg-ten-2pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 1.0}
+{"slug": "astatc-nfl-ten-lv-2026-12-27-safety-0pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.98, "filled": 1.0}
+{"slug": "atc-nfl-ten-lv-2026-12-27-winner-3q-draw", "settlement": 1.0, "won_side": "yes", "our_side": "no", "won": false, "price": 0.87, "filled": 0.12}
+{"slug": "astatc-nfl-ten-lv-2026-12-27-margin-long-1-6", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.96, "filled": 2.26}
+{"slug": "astatc-nfl-ten-lv-2026-12-27-race35-lv", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 68.0}
+{"slug": "astatc-nfl-ten-lv-2026-12-27-htft-home-away", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.94, "filled": 4.0}
