@@ -190,3 +190,10 @@
 {"slug": "tsc-cfb-duke-arz-2026-12-28-total-68pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.88, "filled": 1.0}
 {"slug": "atc-cfb-duke-arz-2026-12-28-winner-2q-draw", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.87, "filled": 3.0}
 {"slug": "atc-cfb-duke-arz-2026-12-28-winner-4q-draw", "settlement": 1.0, "won_side": "yes", "our_side": "no", "won": false, "price": 0.85, "filled": 8.71}
+{"slug": "asc-cfb-ecar-sc-2026-12-29-neg-10pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.98, "filled": 93.0}
+{"slug": "asc-cfb-ecar-sc-2026-12-29-neg-9pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.96, "filled": 94.0}
+{"slug": "asc-cfb-ecar-sc-2026-12-29-neg-8pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.95, "filled": 1.0}
+{"slug": "asc-cfb-ecar-sc-2026-12-29-neg-7pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.94, "filled": 20.0}
+{"slug": "asc-cfb-ecar-sc-2026-12-29-neg-6pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.93, "filled": 93.68}
+{"slug": "asc-cfb-ecar-sc-2026-12-29-neg-5pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.92, "filled": 5.72}
+{"slug": "aec-cfb-ecar-sc-2026-12-29", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.85, "filled": 2.0}
