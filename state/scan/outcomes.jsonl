@@ -207,3 +207,5 @@
 {"slug": "asc-cfb-okst-clmsn-2026-12-29-pos-19pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.91, "filled": 0.81}
 {"slug": "asc-cfb-okst-clmsn-2026-12-29-pos-20pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.95, "filled": 99.0}
 {"slug": "asc-cfb-okst-clmsn-2026-12-29-pos-21pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.97, "filled": 1.0}
+{"slug": "asc-cfb-okst-clmsn-2026-12-29-neg-23pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 0.95}
+{"slug": "asc-cfb-okst-clmsn-2026-12-29-neg-21pt5", "settlement": 1.0, "won_side": "yes", "our_side": "no", "won": false, "price": 0.97, "filled": 1.0}
