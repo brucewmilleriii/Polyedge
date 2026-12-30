@@ -209,3 +209,12 @@
 {"slug": "asc-cfb-okst-clmsn-2026-12-29-pos-21pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.97, "filled": 1.0}
 {"slug": "asc-cfb-okst-clmsn-2026-12-29-neg-23pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.97, "filled": 0.95}
 {"slug": "asc-cfb-okst-clmsn-2026-12-29-neg-21pt5", "settlement": 1.0, "won_side": "yes", "our_side": "no", "won": false, "price": 0.97, "filled": 1.0}
+{"slug": "asc-cfb-hou-ore-2026-12-29-neg-20pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.965, "filled": 34.63}
+{"slug": "asc-cfb-hou-ore-2026-12-29-neg-17pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.945, "filled": 2.0}
+{"slug": "asc-cfb-hou-ore-2026-12-29-neg-21pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.98, "filled": 50.1}
+{"slug": "asc-cfb-hou-ore-2026-12-29-neg-19pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.96, "filled": 2.0}
+{"slug": "asc-cfb-hou-ore-2026-12-29-neg-9pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.895, "filled": 0.79}
+{"slug": "asc-cfb-hou-ore-2026-12-29-pos-27pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.88, "filled": 0.99}
+{"slug": "asc-cfb-hou-ore-2026-12-29-pos-30pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.91, "filled": 1.0}
+{"slug": "asc-cfb-hou-ore-2026-12-29-pos-38pt5", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.96, "filled": 1.0}
+{"slug": "asc-cfb-hou-ore-2026-12-29-neg-8pt5", "settlement": 0.0, "won_side": "no", "our_side": "no", "won": true, "price": 0.955, "filled": 1.0}
