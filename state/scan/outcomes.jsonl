@@ -242,3 +242,4 @@
 {"slug": "kpic-usta-honeydeuce-2026-09-20-gte750k", "settlement": 0.37, "won_side": "no", "our_side": "no", "won": true, "price": 0.98, "filled": 58.59}
 {"slug": "kpic-usta-honeydeuce-2026-09-20-gte900k", "settlement": 0.17, "won_side": "no", "our_side": "no", "won": true, "price": 0.98, "filled": 3.73}
 {"slug": "apdc-trumpadmin-2026-rodsco", "settlement": 0.0, "won_side": "no", "our_side": "yes", "won": false, "price": 0.93, "filled": 4.0}
+{"slug": "aimc-xai-grok-5-2027-03-31", "settlement": 1.0, "won_side": "yes", "our_side": "yes", "won": true, "price": 0.92, "filled": 3.0}
